@@ -15,7 +15,7 @@ export const products: Product[] = [
     description: 'Hand-picked at peak ripeness, dry-fermented 12 hours, submerged in water 24 hours, and dried on raised beds for 16–20 days. A nuanced Burundian with warm spice and fruit.',
     weightOz: 8.8,
     priceInCents: 2300,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.seycoffee.com/cdn/shop/files/2026Bukeye_Musumba_Lot_1-Burundi_2560x.png?v=1771473546',
     buyUrl: 'https://www.seycoffee.com/products/2026-bukeye-gaharo-hill-burundi',
   },
   {
@@ -29,7 +29,7 @@ export const products: Product[] = [
     description: 'A single-producer lot from Peru with tropical aromatics and delicate floral sweetness. Roasted for clarity.',
     weightOz: 8.8,
     priceInCents: 2300,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.seycoffee.com/cdn/shop/files/2026AlbinoIbias_TresCedros-Peru_2560x.png?v=1770276474',
     buyUrl: 'https://www.seycoffee.com/products/2026-albino-ibias-tres-cedros-peru',
   },
   {
@@ -43,7 +43,7 @@ export const products: Product[] = [
     description: 'Hand-picked at peak ripeness, dry-fermented 24 hours, and dried on raised beds for 30 days. A vibrant Colombian from Sierra Morena.',
     weightOz: 8.8,
     priceInCents: 2300,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.seycoffee.com/cdn/shop/files/2026WilsonAlba_SierraMorena_2ndHarvest-Colombia_2560x.png?v=1770277245',
     buyUrl: 'https://www.seycoffee.com/products/2026-wilson-alba-sierra-morena-2nd-harvest-colombia',
   },
 
@@ -61,7 +61,7 @@ export const products: Product[] = [
     description: 'Devocion\'s house blend — rich notes of nuts and cherry with a dark chocolate finish. Sourced from active Colombian harvest regions and delivered within days of roasting.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.devocion.com/cdn/shop/files/TORO-8oz-Devocion-45106166_1024x.png?v=1746657746',
     buyUrl: 'https://www.devocion.com/products/house-blend-coffee-toro',
   },
   {
@@ -75,7 +75,7 @@ export const products: Product[] = [
     description: 'Grown at 1,750–1,850m elevation. Sweet orange, vanilla, and a syrupy body make this a standout light roast from Colombia.',
     weightOz: 12,
     priceInCents: 2420,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.devocion.com/cdn/shop/files/Honey-12oz-Devocion-45102948_1024x.png?v=1746657596',
     buyUrl: 'https://www.devocion.com/products/coffee-colombia-honey',
   },
   {
@@ -89,7 +89,7 @@ export const products: Product[] = [
     description: 'Wild berries and Andean blueberry (agraz) notes with cocoa butter and caramel. A house blend that captures Colombia\'s wilder side.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.devocion.com/cdn/shop/files/Wild-Forest-12oz-Devocion-45103796_1024x.png?v=1746657634',
     buyUrl: 'https://www.devocion.com/products/house-blend-coffee-wild-forest',
   },
 
@@ -107,7 +107,7 @@ export const products: Product[] = [
     description: 'A blend of Guatemalan and Colombian lots — Finca Huixoc and Finca El Diviso — delivering toffee sweetness with bright citrus and a date-like finish.',
     weightOz: 12,
     priceInCents: 2300,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://static1.squarespace.com/static/58edb6ccb8a79b8da907abe8/5e667a3527360a0a03b16e80/622262b620d8dd3455678156/1640122578500/ITSAHOOT2+FINAL.jpg?format=1500w',
     buyUrl: 'https://cogcoffee.com/products/its-a-hoot-blend',
   },
   {
@@ -121,7 +121,7 @@ export const products: Product[] = [
     description: 'From Finca Santa Elisa Pachup in the Acatenango region. Depulped, wet fermented 16 hours, sun-dried 18–20 days on patio.',
     weightOz: 12,
     priceInCents: 2100,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://static1.squarespace.com/static/58edb6ccb8a79b8da907abe8/5e667a3527360a0a03b16e80/622262b620d8dd3455678156/1640122578500/ITSAHOOT2+FINAL.jpg?format=1500w',
     buyUrl: 'https://cogcoffee.com/products/guatemalancoffeesantaelisa',
   },
   {
@@ -135,7 +135,7 @@ export const products: Product[] = [
     description: 'A rare Gesha varietal from Huila, Colombia, processed with anaerobic washed technique. Complex and exotic.',
     weightOz: 12,
     priceInCents: 3000,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://static1.squarespace.com/static/58edb6ccb8a79b8da907abe8/5e667a3527360a0a03b16e80/6706f7efad3fa635535b6f74/1767633430774/cover+image+el_diviso+farm+nestor+lasso+holing+cherries.jpg?format=1500w',
     buyUrl: 'https://cogcoffee.com/products/colombiagesha',
   },
 
@@ -153,7 +153,7 @@ export const products: Product[] = [
     description: 'A blend of one natural Ethiopian, one washed Ethiopian, and one washed Colombian. Organic and micro-batch roasted almost daily.',
     weightOz: 16,
     priceInCents: 2200,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://shop.alanascoffeeroasters.com/cdn/shop/products/DSC_6929.jpg?v=1668642549',
     buyUrl: 'https://shop.alanascoffeeroasters.com/products/10th-street-1lb',
   },
   {
@@ -167,7 +167,7 @@ export const products: Product[] = [
     description: 'An approachable morning blend perfect for starting your day. Smooth and balanced with gentle sweetness.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://shop.alanascoffeeroasters.com/cdn/shop/collections/Copy_of_DSC_3070.jpg?v=1640852515',
     buyUrl: 'https://shop.alanascoffeeroasters.com/collections/frontpage',
   },
   {
@@ -181,7 +181,7 @@ export const products: Product[] = [
     description: 'A rotating single-origin selection sourced from Bolivia, Congo, Ecuador, Mexico, Nicaragua, and Uganda. Hand-roasted in small batches.',
     weightOz: 12,
     priceInCents: 2400,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://shop.alanascoffeeroasters.com/cdn/shop/products/DSC_6929.jpg?v=1668642549',
     buyUrl: 'https://shop.alanascoffeeroasters.com/collections/all',
   },
 
@@ -199,7 +199,7 @@ export const products: Product[] = [
     description: 'The Mona Lisa of Coffee — Unincorporated\'s signature espresso blend. Rich, balanced, and endlessly satisfying.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://unincorporated.coffee/cdn/shop/files/QuietProphetBag.png?v=1692304612&width=2048',
     buyUrl: 'https://unincorporated.coffee/products/copy-of-quiet-prophet-espresso-the-mona-lisa-of-coffee',
   },
   {
@@ -213,7 +213,7 @@ export const products: Product[] = [
     description: 'For Classy People — a mostly washed blend of Ethiopian, Colombian, and Guatemalan coffees. Smooth and approachable.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://unincorporated.coffee/cdn/shop/files/ThreeIdiotsBag.png?v=1692304716&width=2048',
     buyUrl: 'https://unincorporated.coffee/products/three-idiots-a-classy-blend-for-classy-people',
   },
   {
@@ -227,7 +227,7 @@ export const products: Product[] = [
     description: 'From the Sewda Washing Station in Guji, Ethiopia. A natural-process single origin with bright citrus and cola-like sweetness.',
     weightOz: 12,
     priceInCents: 2700,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://unincorporated.coffee/cdn/shop/files/QuietProphetBag.png?v=1692304612&width=2048',
     buyUrl: 'https://unincorporated.coffee/products/sewdafire',
   },
 
@@ -245,7 +245,7 @@ export const products: Product[] = [
     description: '100% Arabica blend from Brazil\'s Cerrado region and Colombia\'s Pereira region. Employee-owned and affordably priced.',
     weightOz: 8,
     priceInCents: 800,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.sputnikcoffeecompany.com/cdn/shop/products/8oz_1024x.jpg?v=1606177271',
     buyUrl: 'https://www.sputnikcoffeecompany.com/products/sputnik-medium-roast-8oz',
   },
   {
@@ -259,7 +259,7 @@ export const products: Product[] = [
     description: 'The same great Sputnik blend in a vacuum-sealed tin for maximum freshness. Medium grind for drip makers.',
     weightOz: 8,
     priceInCents: 800,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.sputnikcoffeecompany.com/cdn/shop/files/CanShopify_1024x.png?v=1739195056',
     buyUrl: 'https://www.sputnikcoffeecompany.com/products/8oz-sputnik-coffee-ground-vacuum-tin',
   },
   {
@@ -273,7 +273,7 @@ export const products: Product[] = [
     description: 'Bulk bag of Sputnik\'s employee-owned blend. Available in regular, espresso, or decaf roast at a steep discount.',
     weightOz: 80,
     priceInCents: 4000,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.sputnikcoffeecompany.com/cdn/shop/products/5lb_1024x.jpg?v=1606177250',
     buyUrl: 'https://www.sputnikcoffeecompany.com/products/5lb-sputnik-coffee',
   },
 
@@ -291,7 +291,7 @@ export const products: Product[] = [
     description: 'Full mouth feel with subtle fruity notes and a pure, powerful finish. Bold and unapologetic — a Chicago classic.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://cdn.shopify.com/s/files/1/0605/2469/1549/files/BSCWebGraphics_ETHIOPIASIDAMOGUJI_720x720.png',
     buyUrl: 'https://bigshoulderscoffee.com/products/bold-slugger',
   },
   {
@@ -305,7 +305,7 @@ export const products: Product[] = [
     description: 'A tri-origin espresso blend featuring washed, natural, and honey processed coffees. Named for the year Chicago was incorporated.',
     weightOz: 12,
     priceInCents: 2200,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://bigshoulderscoffee.com/cdn/shop/files/BSCWebGraphics_1848ESPRESSO.png?v=1759856645',
     buyUrl: 'https://bigshoulderscoffee.com/products/1848',
   },
   {
@@ -319,7 +319,7 @@ export const products: Product[] = [
     description: 'From Pitalito, Huila — citrus up front, soft stone-fruit sweetness through the middle, and a calm dry finish. Bright without being sharp.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://bigshoulderscoffee.com/cdn/shop/files/BSCWebTile-ColombiaLaboyano_c9828a85-02a3-4af9-a80b-cd23bfca3d1a.png?v=1769190519',
     buyUrl: 'https://bigshoulderscoffee.com/products/colombia-laboyano',
   },
 
@@ -337,7 +337,7 @@ export const products: Product[] = [
     description: 'From the Sierra Mazateca in Oaxaca, Mexico. Fermented 24 hours and sun-dried on straw mats and raised beds.',
     weightOz: 12,
     priceInCents: 2100,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://tweedcoffee.com/cdn/shop/files/Foxtrot_cover.jpg?v=1697131761',
     buyUrl: 'https://tweedcoffee.com/products/sierra-mazateca-reserve',
   },
   {
@@ -351,7 +351,7 @@ export const products: Product[] = [
     description: 'A brewed coffee blend — 50% Colombia Los Rosales and Peruvian lots. Designed for everyday drip brewing.',
     weightOz: 12,
     priceInCents: 1700,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://tweedcoffee.com/cdn/shop/files/Foxtrot_cover.jpg?v=1697131761',
     buyUrl: 'https://tweedcoffee.com/products/foxtrot',
   },
   {
@@ -365,7 +365,7 @@ export const products: Product[] = [
     description: '50% Guatemala San Carlos (washed), 30% Ethiopia Sidama (natural), 20% Kenya/Ethiopia blend. Sweet, fruity, and syrupy.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://tweedcoffee.com/cdn/shop/files/Vixen_cover.jpg?v=1697131962',
     buyUrl: 'https://tweedcoffee.com/products/vixen-1',
   },
 
@@ -383,7 +383,7 @@ export const products: Product[] = [
     description: 'From Santa Rosa, Guatemala. Catuai and Catimor varieties grown at 800–1,200m. Smooth body with a gentle citrus finish.',
     weightOz: 12,
     priceInCents: 1650,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.avocacoffee.com/wp-content/uploads/2024/08/Avoca-solor-chapin-1.jpg',
     buyUrl: 'https://www.avocacoffee.com/shop/solo-chapin/',
   },
   {
@@ -397,7 +397,7 @@ export const products: Product[] = [
     description: 'From the Tarrazu region at 1,200–2,000m. Caturra and Catuai varieties with candied almond aroma and sparkling acidity.',
     weightOz: 12,
     priceInCents: 1950,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.avocacoffee.com/wp-content/uploads/2024/08/Avoca-puro-tico-1.jpg',
     buyUrl: 'https://www.avocacoffee.com/shop/puro-tico/',
   },
   {
@@ -411,7 +411,7 @@ export const products: Product[] = [
     description: 'Avoca\'s house blend. Typica, Castillo, Caturra, Catuai, and Bourbon varieties at 1,200–1,800m. Malty body with a dry, lingering finish.',
     weightOz: 12,
     priceInCents: 1650,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.avocacoffee.com/wp-content/uploads/2024/08/Avoca-mogwai.jpg',
     buyUrl: 'https://www.avocacoffee.com/shop/mogwai/',
   },
 
@@ -429,7 +429,7 @@ export const products: Product[] = [
     description: 'A balanced, malty house blend featuring Catuai, Caturra, Lempira, Pacas, Bourbon, and Mundo Novo varieties grown at 950–2,000m.',
     weightOz: 12,
     priceInCents: 1500,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://districtroasters.com/cdn/shop/files/2026-02-house-blend_1200x1200.jpg?v=1770328807',
     buyUrl: 'https://districtroasters.com/products/totally-righteous-house-blend',
   },
   {
@@ -443,7 +443,7 @@ export const products: Product[] = [
     description: 'A washed Colombian bean aged in Four Roses whiskey barrels. Small-batch release with a whiskey-influenced flavor profile.',
     weightOz: 12,
     priceInCents: 2200,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://districtroasters.com/cdn/shop/products/IMG_0971_1200x1200.jpg?v=1638546336',
     buyUrl: 'https://districtroasters.com/products/district-whiskey-whisper',
   },
   {
@@ -457,7 +457,7 @@ export const products: Product[] = [
     description: 'A rotating Ethiopian single origin showcasing DISTRICT\'s fourth-wave sourcing philosophy. Direct trade certified.',
     weightOz: 12,
     priceInCents: 1700,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://districtroasters.com/cdn/shop/files/2026-02-house-blend_1200x1200.jpg?v=1770328807',
     buyUrl: 'https://districtroasters.com/collections/all-coffees-and-blends',
   },
 
@@ -475,7 +475,7 @@ export const products: Product[] = [
     description: 'From Nyeri and Kirinyaga Counties, Kenya. A fully washed AA grade with vibrant berry character and citrus brightness.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://bwcroasters.com/cdn/shop/files/ChatGPT_Image_Jul_31_2025_10_37_29_AM.png?v=1753976264&width=1024',
     buyUrl: 'https://bwcroasters.com/products/kirinyaga-aa',
   },
   {
@@ -489,7 +489,7 @@ export const products: Product[] = [
     description: 'From Norte de Santander, Colombia. Rich and chocolatey with a bright grapefruit finish.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://bwcroasters.com/cdn/shop/files/Catatumbo_99c84f61-04d6-43d7-84cf-452010c2fe94.png?v=1756321458&width=1024',
     buyUrl: 'https://bwcroasters.com/products/catatumbo',
   },
   {
@@ -503,7 +503,7 @@ export const products: Product[] = [
     description: 'From the Songwe Highlands, Tanzania. Fermented 24–48 hours, soaked 8–12 hours, dried on raised beds 9–14 days.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://bwcroasters.com/cdn/shop/files/Iyula.png?v=1756321119&width=1024',
     buyUrl: 'https://bwcroasters.com/products/iyula',
   },
 
@@ -521,7 +521,7 @@ export const products: Product[] = [
     description: 'A classic Sumatran with exotic spice and earthy depth. Wet-hulled in the traditional Indonesian style.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.swingscoffee.com/cdn/shop/files/SumatraBlueTiger_4f6bda34-e0bd-4d7d-a1b7-b184be73c50d.png?v=1762985191',
     buyUrl: 'https://www.swingscoffee.com/products/sumatra-blue-tiger',
   },
   {
@@ -535,7 +535,7 @@ export const products: Product[] = [
     description: 'A patented recipe from 1918 — the coffee that improves in quality as it cools in the cup. Over a century of refinement.',
     weightOz: 12,
     priceInCents: 1500,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.swingscoffee.com/cdn/shop/files/Mesco_Web.png?v=1758730097',
     buyUrl: 'https://www.swingscoffee.com/products/mesco',
   },
   {
@@ -549,7 +549,7 @@ export const products: Product[] = [
     description: 'A bold dark roast blend of Costa Rican, Guatemalan, and Sumatran coffees. Roasting since 1916.',
     weightOz: 12,
     priceInCents: 1500,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.swingscoffee.com/cdn/shop/files/Hero_image_2_56b68c44-0929-4712-a728-60d9f4e282e1.png?v=1769435390',
     buyUrl: 'https://www.swingscoffee.com/products/diplomat',
   },
 
@@ -567,7 +567,7 @@ export const products: Product[] = [
     description: 'From the Guji Zone at 1,650–2,000m. Over 600 smallholder farmers contribute to this natural-processed lot.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://d2j6dbq0eux0bg.cloudfront.net/images/117528006/4928064176.webp',
     buyUrl: 'https://qualiacoffeeroasters.com/products/ethiopia-uraga-natural',
   },
   {
@@ -581,7 +581,7 @@ export const products: Product[] = [
     description: 'From Sul de Minas, Brazil. Yellow Catucai, Catuai, Bourbon, and other varieties. Low acidity, full body, brown sugar sweetness.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://d2j6dbq0eux0bg.cloudfront.net/images/117528006/5038657283.jpg',
     buyUrl: 'https://qualiacoffeeroasters.com/products/brazil-fazenda-do-salto',
   },
   {
@@ -595,7 +595,7 @@ export const products: Product[] = [
     description: 'From the Gedeo Zone at 2,000–2,200m. Cherries vacuum-sealed in stainless steel canisters and fermented 4–5 days for enhanced citrus notes.',
     weightOz: 12,
     priceInCents: 2200,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://d2j6dbq0eux0bg.cloudfront.net/images/117528006/5160224640.jpg',
     buyUrl: 'https://qualiacoffeeroasters.com/products/ethiopia-worka-sakaro-anaerobic-natural',
   },
 
@@ -613,7 +613,7 @@ export const products: Product[] = [
     description: 'Elixr\'s darker "brunch blend" — low acidity, smooth, and perfect for lazy weekend mornings.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://elixrcoffee.com/cdn/shop/products/weekenderNEW_1200x1200.png?v=1556206173',
     buyUrl: 'https://elixrcoffee.com/products/weekender-blend',
   },
   {
@@ -627,7 +627,7 @@ export const products: Product[] = [
     description: 'Pleasantly sweet, balanced, and silky. Elixr\'s lighter style applied to a crowd-pleasing blend.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://elixrcoffee.com/cdn/shop/products/treehouseNEW_1200x1200.png?v=1556205902',
     buyUrl: 'https://elixrcoffee.com/products/treehouse-blend',
   },
   {
@@ -641,7 +641,7 @@ export const products: Product[] = [
     description: 'A seasonal sipping espresso with floral, candy-like sweetness. Good Food Award-winning roaster.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://elixrcoffee.com/cdn/shop/products/lunarNEW_1200x1200.png?v=1556205846',
     buyUrl: 'https://elixrcoffee.com/products/lunar-lander-seasonal',
   },
 
@@ -659,7 +659,7 @@ export const products: Product[] = [
     description: 'From Tolima, Colombia at 1,550–1,850m. One of Persimmon\'s rotating single-origin selections. Best of Philly winner.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://persimmoncoffee.com/cdn/shop/files/PRODUCT_1.jpg?v=1734459521',
     buyUrl: 'https://persimmoncoffee.com/products/colombia-gaeul',
   },
   {
@@ -673,7 +673,7 @@ export const products: Product[] = [
     description: 'A monthly subscription — one new single-origin coffee each month, shipped on the first Friday. The best way to experience Persimmon.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://persimmoncoffee.com/cdn/shop/files/january-2025-02_98ea7022-f538-4b79-a011-db38f10f8d9e.png?v=1734952167',
     buyUrl: 'https://persimmoncoffee.com/products/friday-coffee-club',
   },
 
@@ -691,7 +691,7 @@ export const products: Product[] = [
     description: 'A bold El Salvadorian single origin with deep chocolate and bright citrus. Unapologetically BRASH.',
     weightOz: 12,
     priceInCents: 2100,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://brashcoffee.com/cdn/shop/files/brash_product-Miguel_Menedez_Las_delicias_2.png?v=1770506122',
     buyUrl: 'https://brashcoffee.com/products/miguel-menendez',
   },
   {
@@ -705,7 +705,7 @@ export const products: Product[] = [
     description: 'From Finca San Luis El Volcancito, Guatemala. Sweet, nutty, and beautifully balanced.',
     weightOz: 12,
     priceInCents: 3000,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://brashcoffee.com/cdn/shop/files/brash_product-Dos_Ninas.png?v=1770506247',
     buyUrl: 'https://brashcoffee.com/products/dos-ninas-san-isidro',
   },
   {
@@ -719,7 +719,7 @@ export const products: Product[] = [
     description: 'From the Bensa region of Sidamo, Ethiopia, Ayla station. A delicate, aromatic single origin.',
     weightOz: 12,
     priceInCents: 2200,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://brashcoffee.com/cdn/shop/files/brash_product-Dos_Ninas.png?v=1770506247',
     buyUrl: 'https://brashcoffee.com/products/ethiopia-bensa',
   },
 
@@ -737,7 +737,7 @@ export const products: Product[] = [
     description: 'Hints of floral and fruit, smooth and sweet. A breakfast blend-style coffee from Atlanta\'s longest-running roaster.',
     weightOz: 16,
     priceInCents: 1500,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://d2j6dbq0eux0bg.cloudfront.net/images/23634582/1340669937.jpg',
     buyUrl: 'https://atlantacoffeeroasters.com/Bills-Special-p176992880',
   },
   {
@@ -751,7 +751,7 @@ export const products: Product[] = [
     description: 'The original Atlanta house blend dating to 1983. Four decades of craft in every cup.',
     weightOz: 16,
     priceInCents: 1500,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://d2j6dbq0eux0bg.cloudfront.net/images/23634582/1340666614.jpg',
     buyUrl: 'https://atlantacoffeeroasters.com/Shreider-OG-Blend-p177277706',
   },
   {
@@ -765,7 +765,7 @@ export const products: Product[] = [
     description: 'From the Cerrado region of Brazil, Santana farm. Delicious, smooth, and approachable.',
     weightOz: 16,
     priceInCents: 1499,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://d2j6dbq0eux0bg.cloudfront.net/images/23634582/1340653498.jpg',
     buyUrl: 'https://atlantacoffeeroasters.com/Brazil-Cerrado-Santana-Light-Roast-p180939872',
   },
 
@@ -783,7 +783,7 @@ export const products: Product[] = [
     description: 'A Northern Italian espresso-style blend roasted on Panther\'s vintage 1927 Probat. Creamy, mellow, and balanced.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://panthercoffee.com/cdn/shop/files/1927_12oz_bag_angled_faf78ec0-12c0-4f41-9bce-8eb85d6bf6b0.jpg?v=1749571539',
     buyUrl: 'https://panthercoffee.com/products/1927-panther-coffee-blend',
   },
   {
@@ -797,7 +797,7 @@ export const products: Product[] = [
     description: 'USDA Organic blend of Ethiopian and Ugandan coffees. Concord grape notes with a round, velvety finish.',
     weightOz: 12,
     priceInCents: 2300,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://panthercoffee.com/cdn/shop/files/west_coast_12oz_bag.jpg?v=1749565911',
     buyUrl: 'https://panthercoffee.com/products/west-coast-panther-coffee-blend',
   },
   {
@@ -811,7 +811,7 @@ export const products: Product[] = [
     description: 'A creamy, soft blend of Brazilian and Nicaraguan coffees. Sweet black cherry and sugarcane finish.',
     weightOz: 12,
     priceInCents: 2100,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://panthercoffee.com/cdn/shop/files/east_coast_12oz_bag_ac730e08-c6d3-454b-92a4-cf70a6146f1d.jpg?v=1749566261',
     buyUrl: 'https://panthercoffee.com/products/east-coast-panther-coffee-blend',
   },
 
@@ -829,7 +829,7 @@ export const products: Product[] = [
     description: 'Cafe Femenino certified organic Peruvian beans from Northern Peru. Silky body and rich depth.',
     weightOz: 12,
     priceInCents: 1700,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.greatcirclecoffee.com/cdn/shop/files/2B5215DE-3A7B-46E7-8507-6D11699D287E.jpg?v=1743427362',
     buyUrl: 'https://www.greatcirclecoffee.com/products/gc-heart',
   },
   {
@@ -843,7 +843,7 @@ export const products: Product[] = [
     description: 'A rich, chocolatey blend with hints of citrus. Balanced and easy to brew — Great Circle\'s everyday coffee.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.greatcirclecoffee.com/cdn/shop/files/0EC1561E-511B-4A26-A17A-504D2ED405BF.jpg?v=1742956090',
     buyUrl: 'https://www.greatcirclecoffee.com/products/primavera',
   },
   {
@@ -857,7 +857,7 @@ export const products: Product[] = [
     description: 'An organic blend of Guatemalan and Peruvian coffees, designed specifically for cold brewing.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.greatcirclecoffee.com/cdn/shop/files/B8801070-DAC1-4703-BB31-4CE3634BB338.jpg?v=1742955144',
     buyUrl: 'https://www.greatcirclecoffee.com/products/deep-house-1',
   },
 
@@ -875,7 +875,7 @@ export const products: Product[] = [
     description: 'A layered espresso that transforms flavor as you drink it. Pleasant sweetness with a touch of smokiness.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://presscoffee.com/cdn/shop/files/twitch-espresso_bd914e75-b8ae-40cd-b450-2be8a89c54a1_1200x1200.png?v=1691181943',
     buyUrl: 'https://presscoffee.com/products/twitch',
   },
   {
@@ -889,7 +889,7 @@ export const products: Product[] = [
     description: 'USDA Organic certified blend from Press\'s carefully curated sourcing partners. All coffee roasted to order.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://presscoffee.com/cdn/shop/files/evergreen-organic-bag-2_1200x1200.png?v=1748627880',
     buyUrl: 'https://presscoffee.com/products/evergreen-certified-organic-coffee-blend',
   },
   {
@@ -903,7 +903,7 @@ export const products: Product[] = [
     description: 'A natural-processed Guatemalan with wine-like complexity. From Press\'s own Panama farm connections.',
     weightOz: 12,
     priceInCents: 2200,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://presscoffee.com/cdn/shop/products/GuatemalaAyarzaWineSeries_1200x1200.png?v=1658179855',
     buyUrl: 'https://presscoffee.com/products/guatemala-ayarza-natural',
   },
 
@@ -921,7 +921,7 @@ export const products: Product[] = [
     description: '3 parts Colombia, 1 part Brazil in a 3:1 washed-to-natural ratio. Berries and milk chocolate. Available at Whole Foods Market.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://cartelroasting.co/wp-content/uploads/2022/12/B48-GCA-award-mockup-SIDE.png',
     buyUrl: 'https://cartelroasting.co/shop/blend-forty-eight/',
   },
   {
@@ -935,7 +935,7 @@ export const products: Product[] = [
     description: 'From El Carmen Estate in Apaneca-Ilamatepec, by the Alfaro family. Approachable and naturally sweet, works great as filter and espresso.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://cartelroasting.co/wp-content/uploads/2025/02/colombia-finca-la-reserva-mockup-SIDE.png',
     buyUrl: 'https://cartelroasting.co/shop_online/',
   },
   {
@@ -949,7 +949,7 @@ export const products: Product[] = [
     description: 'Cartel rotates ~6 single origins at a time by season. Always experimenting, always exceptional.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://cartelroasting.co/wp-content/uploads/2026/01/colombia-buesaco-bag-mockup-SIDE.png',
     buyUrl: 'https://cartelroasting.co/shop_online/',
   },
 
@@ -967,7 +967,7 @@ export const products: Product[] = [
     description: 'The flagship blend from Richmond\'s beloved family-owned roaster. Balanced, smooth, and crafted with two decades of roasting wisdom.',
     weightOz: 12,
     priceInCents: 1523,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://blanchardscoffee.com/cdn/shop/files/Blanchards_12oz_Product_Blanchards.png?v=1705356701',
     buyUrl: 'https://blanchardscoffee.com/products/blanchardsblend',
   },
   {
@@ -981,7 +981,7 @@ export const products: Product[] = [
     description: 'Full-bodied, rich, and sweet. A handshake of South American and Central African coffees.',
     weightOz: 12,
     priceInCents: 1633,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://blanchardscoffee.com/cdn/shop/files/Blanchards_12oz_Product_Handshake.png?v=1705356778',
     buyUrl: 'https://blanchardscoffee.com/products/handshake',
   },
   {
@@ -995,7 +995,7 @@ export const products: Product[] = [
     description: 'From the Guji Zone, Shakisso, Ethiopia. A natural-process stunner with berry sweetness and tea-like complexity.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://blanchardscoffee.com/cdn/shop/files/blanchards_broadstreet_front_a985903d-8fd7-43f5-9e12-6ed88244a5bf.jpg?v=1595680436',
     buyUrl: 'https://blanchardscoffee.com/products/hateso',
   },
 
@@ -1013,7 +1013,7 @@ export const products: Product[] = [
     description: 'From Huila region, El Cielo farm by Duglas Molina. Roasted for both espresso and filter.',
     weightOz: 12,
     priceInCents: 2300,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://cdn.shopify.com/s/files/1/0011/6867/0773/files/Seamless_9_Swans_web_e46c0aa4-9510-465a-a5c9-e8b0d30c0acb.jpg?v=1728061759',
     buyUrl: 'https://elmcoffeeroasters.com/products/9-swans-seasonal-coffee-2',
   },
   {
@@ -1027,7 +1027,7 @@ export const products: Product[] = [
     description: 'From Huila, San Augustin at 2,000m. Also described as apricot, lemongrass, and maraschino cherry.',
     weightOz: 12,
     priceInCents: 2100,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://cdn.shopify.com/s/files/1/0011/6867/0773/files/Seamless_9_Swans_web_e46c0aa4-9510-465a-a5c9-e8b0d30c0acb.jpg?v=1728061759',
     buyUrl: 'https://elmcoffeeroasters.com/products/colombia-hugo-melo',
   },
   {
@@ -1041,7 +1041,7 @@ export const products: Product[] = [
     description: 'A single-origin Colombian from Huila at 1,800m. Clean, sweet, and roasted for clarity.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://elmcoffeeroasters.com/cdn/shop/files/Seamless_ElmSeasonalDecafweb_fcd1a9c4-f3dd-4cfc-ac32-bc58b5046bea.jpg?v=1728062591',
     buyUrl: 'https://elmcoffeeroasters.com/shop',
   },
 
@@ -1059,7 +1059,7 @@ export const products: Product[] = [
     description: 'A washed blend of Colombian and Peruvian coffees. Designed to be sweet and approachable even without additions.',
     weightOz: 12,
     priceInCents: 1600,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.squarespace-cdn.com/content/v1/5d8c4671f8f1c35604101679/1601495297637-SQJG0HDMQH4OOV3YYMCN/Slate_Retail_Bags_Front.jpg',
     buyUrl: 'https://slatecoffee.com/product/cream_sugar/',
   },
   {
@@ -1073,7 +1073,7 @@ export const products: Product[] = [
     description: 'Colombia Huila Palestina (washed) and Ethiopia Guji Zone (natural). Designed specifically for espresso.',
     weightOz: 12,
     priceInCents: 1650,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.squarespace-cdn.com/content/v1/5d8c4671f8f1c35604101679/1601495297637-SQJG0HDMQH4OOV3YYMCN/Slate_Retail_Bags_Front.jpg',
     buyUrl: 'https://slatecoffee.com/product/under-pressure/',
   },
   {
@@ -1087,7 +1087,7 @@ export const products: Product[] = [
     description: 'A dual-seed blend of Ethiopian heirloom cultivars from Guji and Gedeo Zones at 1,600–2,300 masl. Fun and unexpected flavors.',
     weightOz: 12,
     priceInCents: 1700,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.squarespace-cdn.com/content/v1/5d8c4671f8f1c35604101679/1601495297637-SQJG0HDMQH4OOV3YYMCN/Slate_Retail_Bags_Front.jpg',
     buyUrl: 'https://slatecoffee.com/product/unfiltered/',
   },
 
@@ -1105,7 +1105,7 @@ export const products: Product[] = [
     description: '50% Ethiopia Gedeb and 50% Kenya Nyeri, both fully washed. Heart\'s precision roasting at its finest.',
     weightOz: 10,
     priceInCents: 2200,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.heartroasters.com/cdn/shop/files/Stereo_Nyeri_LosAndes_2026_OnlineImage.png?v=1769445429',
     buyUrl: 'https://www.heartroasters.com/products/stereo-seasonal-blend',
   },
   {
@@ -1119,7 +1119,7 @@ export const products: Product[] = [
     description: 'From Narino at 2,200m elevation. Fully washed with delicate floral character and berry sweetness.',
     weightOz: 10,
     priceInCents: 2400,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.heartroasters.com/cdn/shop/files/Colombia_JavierOmarColombia_Fellow_2026_OnlineImage_3.png?v=1770998975',
     buyUrl: 'https://www.heartroasters.com/products/colombia-javier-omar',
   },
   {
@@ -1133,7 +1133,7 @@ export const products: Product[] = [
     description: 'A rotating single origin from Kamathura, Nyeri at 1,600–1,750m. Selected for round body and rich sweetness.',
     weightOz: 10,
     priceInCents: 2200,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.heartroasters.com/cdn/shop/files/Phono_LosAndes_2026_OnlineImage_1.png?v=1769453063',
     buyUrl: 'https://www.heartroasters.com/products/phono',
   },
 
@@ -1151,7 +1151,7 @@ export const products: Product[] = [
     description: 'Coava\'s house blend — a chocolate-forward trio of Colombian, Brazilian, and Ethiopian coffees with a spicy finish.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://shop.coavacoffee.com/cdn/shop/files/SO_Blend_1Kilo_Spro_2025_grande.png?v=1743971651',
     buyUrl: 'https://shop.coavacoffee.com/products/s-o-blend-1',
   },
   {
@@ -1165,7 +1165,7 @@ export const products: Product[] = [
     description: 'From Cajamarca, Peru at 1,600–2,000m. Also features brownie, dried cherry, and roasted hazelnut notes.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://shop.coavacoffee.com/cdn/shop/files/ElChicuate_Bulk_spro_1Kilo_2025_0fe1a37f-229e-4bac-9218-e9dd88629867_grande.png?v=1767720936',
     buyUrl: 'https://shop.coavacoffee.com/products/el-chicuate',
   },
   {
@@ -1179,7 +1179,7 @@ export const products: Product[] = [
     description: 'From Aceh region, Sumatra. Fully washed and traditional wet-hulled. A darker roast from Coava\'s innovative lineup.',
     weightOz: 10.58,
     priceInCents: 2200,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://shop.coavacoffee.com/cdn/shop/files/SO_Blend_1Kilo_Spro_2025_grande.png?v=1743971651',
     buyUrl: 'https://shop.coavacoffee.com/collections/coffee',
   },
 
@@ -1197,7 +1197,7 @@ export const products: Product[] = [
     description: 'Sightglass\'s organic espresso blend. A seasonal rotation of direct-trade African and Latin American coffees.',
     weightOz: 12,
     priceInCents: 2100,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://sightglasscoffee.com/cdn/shop/files/Bag-12oz-ESPRESSO-Organic-Owls_Howl.png?v=1768455335',
     buyUrl: 'https://sightglasscoffee.com/products/owls-howl',
   },
   {
@@ -1211,7 +1211,7 @@ export const products: Product[] = [
     description: 'An organic blend of Colombian and Ethiopian coffees that rotates seasonally. Sweet, balanced, and complex.',
     weightOz: 12,
     priceInCents: 2100,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://sightglasscoffee.com/cdn/shop/files/Bag-12oz-BLENDS-Organic-Blueboon.png?v=1763954710',
     buyUrl: 'https://sightglasscoffee.com/products/blueboon',
   },
   {
@@ -1225,7 +1225,7 @@ export const products: Product[] = [
     description: 'A vibrant single-origin Kenyan with bright citrus and raw sugar sweetness. Classic Sightglass precision.',
     weightOz: 12,
     priceInCents: 2750,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://sightglasscoffee.com/cdn/shop/files/12oz-Ecomm_Pack-Kenya-Gatina_AA-min.png?v=1759795560',
     buyUrl: 'https://sightglasscoffee.com/products/kenya-gatina-aa',
   },
 
@@ -1243,7 +1243,7 @@ export const products: Product[] = [
     description: 'Modified washed using an ecopulper to conserve water. A clean, sweet Guatemalan from Ritual\'s direct trade program.',
     weightOz: 12,
     priceInCents: 2500,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://ritualcoffee.com/wp-content/uploads/2023/08/hunapu-20th-1280x1280.png',
     buyUrl: 'https://ritualcoffee.com/shop/coffee/hunapu-guatemala/',
   },
   {
@@ -1257,7 +1257,7 @@ export const products: Product[] = [
     description: 'From Llano Bonito de Naranjo, West Valley. Farm by Osvaldo Gonzalez, milled at Helsar de Zarcero micro-mill.',
     weightOz: 12,
     priceInCents: 2500,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://ritualcoffee.com/wp-content/uploads/2021/04/el-cipres-1-1280x1280.png',
     buyUrl: 'https://ritualcoffee.com/shop/coffee/el-cipres-costa-rica/',
   },
   {
@@ -1271,7 +1271,7 @@ export const products: Product[] = [
     description: 'From Piedra de Rivas, Chirripo at 1,885 masl. Grown by Grace Calderon Jimenez. White honey processed for tropical sweetness.',
     weightOz: 12,
     priceInCents: 2500,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://ritualcoffee.com/wp-content/uploads/2023/10/el-alto25-1-1280x1280.png',
     buyUrl: 'https://ritualcoffee.com/shop/coffee/el-alto-costa-rica/',
   },
 
@@ -1289,7 +1289,7 @@ export const products: Product[] = [
     description: 'Colombia base (~50%) plus rotating washed (~35%) and natural (~15%, currently Rwanda) components. Sweet Bloom\'s everyday blend.',
     weightOz: 10,
     priceInCents: 2100,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://sweetbloomcoffee.com/cdn/shop/files/130598_8eff7b8a844d65b830c0d03f288db5bf.webp?v=1771350633',
     buyUrl: 'https://sweetbloomcoffee.com/products/hometown-blend',
   },
   {
@@ -1303,7 +1303,7 @@ export const products: Product[] = [
     description: 'From Huila, Colombia. A single-origin showcase of Sweet Bloom\'s competition-level roasting.',
     weightOz: 10,
     priceInCents: 2175,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://sweetbloomcoffee.com/cdn/shop/files/sweet-bloom-naranjos-25-scaled.png?v=1765483355',
     buyUrl: 'https://sweetbloomcoffee.com/product/los-naranjos-2/',
   },
   {
@@ -1317,7 +1317,7 @@ export const products: Product[] = [
     description: 'From Guji, Ethiopia. Gold Medal winner at the GCA US & Canada competition. Syrupy and fruit-forward.',
     weightOz: 10,
     priceInCents: 2200,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://sweetbloomcoffee.com/cdn/shop/files/130598_8eff7b8a844d65b830c0d03f288db5bf.webp?v=1771350633',
     buyUrl: 'https://sweetbloomcoffee.com/product/hambela/',
   },
 
@@ -1335,7 +1335,7 @@ export const products: Product[] = [
     description: 'A natural-processed Rwandan with rich berry sweetness and chocolate depth.',
     weightOz: 12,
     priceInCents: 2500,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://cdn.shopify.com/s/files/1/0299/9077/files/2025_Rwanda_Rambagkirakawa_Natural.webp',
     buyUrl: 'https://www.huckleberryroasters.com/shop/products/rwanda-rambagirakawa-natural',
   },
   {
@@ -1349,7 +1349,7 @@ export const products: Product[] = [
     description: 'From Santa Barbara at 1,600 masl. Caramel sweetness with a touch of spice.',
     weightOz: 12,
     priceInCents: 2525,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://cdn.shopify.com/s/files/1/0299/9077/files/Sergio_Enamorado.webp?v=1743619959',
     buyUrl: 'https://www.huckleberryroasters.com/shop/products/honduras-sergio-enamorado',
   },
   {
@@ -1363,7 +1363,7 @@ export const products: Product[] = [
     description: 'A blend highlighting both natural and washed East African coffees. Floral aromatics and cocoa finish.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://cdn.shopify.com/s/files/1/0299/9077/files/Phantom_20Limb_20Blend_a11dcb10-64d3-4986-8cec-2d988e5c65be.webp?v=1731321520',
     buyUrl: 'https://huckleberryroasters.com/products/phantom-limb-blend',
   },
 
@@ -1381,7 +1381,7 @@ export const products: Product[] = [
     description: 'Merit\'s house blend — a Peruvian and Colombian duo designed for everyday drinking. Sweet and balanced.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://meritcoffee.com/cdn/shop/files/Lucem-Colombia-MeritCoffee.webp?v=1762750128',
     buyUrl: 'https://meritcoffee.com/products/lucem-2',
   },
   {
@@ -1395,7 +1395,7 @@ export const products: Product[] = [
     description: 'From Huila, Colombia. Rich and chocolatey with a cherry sweetness that lingers.',
     weightOz: 12,
     priceInCents: 2200,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://meritcoffee.com/cdn/shop/files/AndinoLeal-Colombia-MeritCoffee.webp?v=1762749990',
     buyUrl: 'https://meritcoffee.com/products/andino',
   },
   {
@@ -1409,7 +1409,7 @@ export const products: Product[] = [
     description: 'A rotating single origin that changes every 2–3 weeks. Merit sources 25+ distinct coffees per year.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://meritcoffee.com/cdn/shop/files/Lucem-Colombia-MeritCoffee.webp?v=1762750128',
     buyUrl: 'https://meritcoffee.com/collections/coffee',
   },
 
@@ -1429,7 +1429,7 @@ export const products: Product[] = [
     description: 'Fleet curates coffees from top guest roasters including Sweet Bloom, Parlor Coffee, and Dune Coffee Roasters. Available in-cafe only.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://static1.squarespace.com/static/5539af40e4b0033a4f54912c/t/59a7451137c5810de9019e42/1504134419507/fleet+logo+-05.png?format=1500w',
     buyUrl: 'http://www.fleetcoffee.com/',
   },
   {
@@ -1443,7 +1443,7 @@ export const products: Product[] = [
     description: 'A rotating selection of single-origin pour-overs featuring the best of Fleet\'s guest roaster partners. East Austin\'s go-to coffee destination.',
     weightOz: 12,
     priceInCents: 2200,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://static1.squarespace.com/static/5539af40e4b0033a4f54912c/t/59a7451137c5810de9019e42/1504134419507/fleet+logo+-05.png?format=1500w',
     buyUrl: 'http://www.fleetcoffee.com/',
   },
 
@@ -1461,7 +1461,7 @@ export const products: Product[] = [
     description: 'Named after their flagship Nashville neighborhood. A crowd-pleasing blend roasted in-house.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://frothymonkeycoffee.com/cdn/shop/files/12South-12oz-WB_CM.2025.224.png?v=1742482651',
     buyUrl: 'https://frothymonkeycoffee.com/products/12south',
   },
   {
@@ -1475,7 +1475,7 @@ export const products: Product[] = [
     description: 'Frothy Monkey\'s bold dark roast — unapologetically strong with rich cocoa depth.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://frothymonkeycoffee.com/cdn/shop/files/Brute-12oz-WB_CM.2025.224_b84a69d3-54a7-4a04-9282-6904fee6920a.png?v=1747245906',
     buyUrl: 'https://frothymonkeycoffee.com/products/brute',
   },
   {
@@ -1489,7 +1489,7 @@ export const products: Product[] = [
     description: 'A medium-dark blend featuring Brazilian natural and Central American washed coffees. Honey sweetness throughout.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://frothymonkeycoffee.com/cdn/shop/files/Howler-12oz-WB_CM.2025.224.png?v=1742482651',
     buyUrl: 'https://frothymonkeycoffee.com/products/howler',
   },
 
@@ -1507,7 +1507,7 @@ export const products: Product[] = [
     description: 'A blend of three countries — two Latin American and one African, rotating seasonally. Crema\'s signature offering.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://crema-coffee.com/cdn/shop/files/Coffee_TresBanderas_2024_1200x1200.jpg?v=1728915491',
     buyUrl: 'https://crema-coffee.com/products/tres-banderas',
   },
   {
@@ -1521,7 +1521,7 @@ export const products: Product[] = [
     description: 'Mexico Casimiro (washed) and Ethiopia Mount Kayon (natural). Bright, juicy fruit balanced by clean sweetness.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://crema-coffee.com/cdn/shop/files/Coffee_TresBanderas_2024_1200x1200.jpg?v=1728915491',
     buyUrl: 'https://crema-coffee.com/products/blue-heron',
   },
   {
@@ -1535,7 +1535,7 @@ export const products: Product[] = [
     description: 'Crema\'s rotating single origin — always light to medium roast, always thoughtfully sourced. The coffee that put Nashville on the specialty map.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://crema-coffee.com/cdn/shop/files/Coffee_SingleOrigin_2024_white_1200x1200.jpg?v=1730845587',
     buyUrl: 'https://crema-coffee.com/products/single-origin',
   },
 
@@ -1553,7 +1553,7 @@ export const products: Product[] = [
     description: 'Brazilian natural, Costa Rican washed, and Guatemalan washed. Velvety body with nougat and milk chocolate sweetness.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_Alchemy.png?v=1762963664',
     buyUrl: 'https://georgehowellcoffee.com/products/alchemy-espresso-alc-001',
   },
   {
@@ -1567,7 +1567,7 @@ export const products: Product[] = [
     description: 'From Yirgacheffe, Gedeb. Traditional underwater fermentation. George Howell\'s terroir philosophy at its finest.',
     weightOz: 12,
     priceInCents: 2600,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_BagWorkaChelbessa25.png?v=1762964080',
     buyUrl: 'https://georgehowellcoffee.com/products/worka-chelbessa-ethiopia',
   },
   {
@@ -1581,7 +1581,7 @@ export const products: Product[] = [
     description: 'From the Tarrazu/Dota region. A French roast from the man who coined "terroir" for coffee.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_DotaLight.png?v=1762963926',
     buyUrl: 'https://georgehowellcoffee.com/products/dota-cos-006',
   },
 
@@ -1599,7 +1599,7 @@ export const products: Product[] = [
     description: '70% Brazil Mogiana and 30% Ethiopia Misty Valley, both natural process. Marzipan sweetness.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://gracenotecoffee.com/cdn/shop/files/ALPHA-retailbag_1d017e90-f4d1-40f6-a825-cdc364188b85.jpg?v=1740171185',
     buyUrl: 'https://gracenotecoffee.com/products/alpha',
   },
   {
@@ -1613,7 +1613,7 @@ export const products: Product[] = [
     description: 'From Huehuetenango, San Pedro Necta. A washed Guatemalan with dessert-like sweetness from Boston\'s hidden gem micro-roaster.',
     weightOz: 12,
     priceInCents: 1825,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://gracenotecoffee.com/cdn/shop/files/ALPHA-retailbag_1d017e90-f4d1-40f6-a825-cdc364188b85.jpg?v=1740171185',
     buyUrl: 'https://gracenotecoffee.com/products/guatemala-finca-la-providencia',
   },
   {
@@ -1627,7 +1627,7 @@ export const products: Product[] = [
     description: 'From Guji, Oromia Region — Kayon Mountain Coffee Farm. Chocolate and hibiscus undertones.',
     weightOz: 12,
     priceInCents: 2100,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://gracenotecoffee.com/cdn/shop/files/Misty2021.jpg?v=1738698985',
     buyUrl: 'https://gracenotecoffee.com/products/ethiopia-misty-valley-kayon',
   },
 
@@ -1645,7 +1645,7 @@ export const products: Product[] = [
     description: 'Bourbon Aji variety — 12 hours oxidation in cherry, thermal shock at 50°C, pulped, 80 hours fermentation in plastic cans.',
     weightOz: 12,
     priceInCents: 2800,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.dogwoodcoffee.com/cdn/shop/files/Futurist-Aji_144fe92e-6ee1-4ac0-839a-da52ebfb3c59_grande.png?v=1768344335',
     buyUrl: 'https://www.dogwoodcoffee.com/products/futurist-colombia-finca-las-flores',
   },
   {
@@ -1659,7 +1659,7 @@ export const products: Product[] = [
     description: 'A washed Guatemala and Ethiopia blend. Syrupy body with a candy-coated finish.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.dogwoodcoffee.com/cdn/shop/products/Neon_grande.png?v=1620847812',
     buyUrl: 'https://www.dogwoodcoffee.com/products/neon-espresso',
   },
   {
@@ -1673,7 +1673,7 @@ export const products: Product[] = [
     description: 'A washed Peru and Ethiopia blend. Smooth milk caramel with splashes of citrus. Organic certified.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.dogwoodcoffee.com/cdn/shop/files/Futurist-Aji_144fe92e-6ee1-4ac0-839a-da52ebfb3c59_grande.png?v=1768344335',
     buyUrl: 'https://www.dogwoodcoffee.com/products/futurist-organic-mexico-ethiopia',
   },
 
@@ -1691,7 +1691,7 @@ export const products: Product[] = [
     description: 'Spyhouse\'s lighter blend — smooth, soft, and balanced with elegant brightness. Light + Sweet.',
     weightOz: 12,
     priceInCents: 2250,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://spyhousecoffee.com/cdn/shop/products/SCR_10ozBag_StaroftheNorth.png?v=1742223909',
     buyUrl: 'https://spyhousecoffee.com/products/star-of-the-north',
   },
   {
@@ -1705,7 +1705,7 @@ export const products: Product[] = [
     description: 'Spyhouse\'s signature tri-blend — 1/2 Brazil (pulped natural), 1/3 Guatemala La Esperanza, 1/6 Ethiopia Yirgacheffe (natural).',
     weightOz: 12,
     priceInCents: 2150,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://spyhousecoffee.com/cdn/shop/products/SCR_10ozBag_Orion.png?v=1742223919',
     buyUrl: 'https://spyhousecoffee.com/products/orion',
   },
   {
@@ -1719,7 +1719,7 @@ export const products: Product[] = [
     description: 'A light, fruity Ethiopian single origin. Part of Spyhouse\'s "Light + Fruity" collection.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://spyhousecoffee.com/cdn/shop/products/SCR_10ozBag_StaroftheNorth.png?v=1742223909',
     buyUrl: 'https://spyhousecoffee.com/collections/coffees',
   },
 
@@ -1737,7 +1737,7 @@ export const products: Product[] = [
     description: 'French Truck\'s breakfast blend — three Latin American coffees rotated seasonally. Rich, creamy, with a clean finish.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.frenchtruckcoffee.com/cdn/shop/files/FrenchTruckCoffeeLegrandCOQRouge2_c2b74bc3-5e9b-48e0-aea0-2102edeed269.png?v=1740673265&width=1024',
     buyUrl: 'https://www.frenchtruckcoffee.com/products/le-grand-coq-rouge',
   },
   {
@@ -1751,7 +1751,7 @@ export const products: Product[] = [
     description: 'A dark, full-bodied blend of Central and South American beans. Smooth and assertive — true NOLA style.',
     weightOz: 12,
     priceInCents: 1700,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.frenchtruckcoffee.com/cdn/shop/files/FrenchTruckcoffee_PremiumneworleansDarkRoast_2.png?v=1740673266&width=1024',
     buyUrl: 'https://www.frenchtruckcoffee.com/products/premium-new-orleans-dark-roast',
   },
   {
@@ -1765,7 +1765,7 @@ export const products: Product[] = [
     description: 'Inspired by Cajun folklore — deep and cozy. A seasonal blend with praline sweetness.',
     weightOz: 12,
     priceInCents: 2100,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://www.frenchtruckcoffee.com/cdn/shop/files/FrenchTruckCoffeeLegrandCOQRouge2_c2b74bc3-5e9b-48e0-aea0-2102edeed269.png?v=1740673265&width=1024',
     buyUrl: 'https://www.frenchtruckcoffee.com/products/rougarou',
   },
 
@@ -1783,7 +1783,7 @@ export const products: Product[] = [
     description: 'Mexico Oaxaca (washed) and Ethiopia Guji G2 (washed). Structured for texture and sweetness.',
     weightOz: 12,
     priceInCents: 1900,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://130316444.cdn6.editmysite.com/uploads/1/3/0/3/130316444/6NHGEMHFC7TTAO5LFZMU4FZZ.jpeg',
     buyUrl: 'https://www.heycoffeeco.com/product/hello-espresso/168',
   },
   {
@@ -1797,7 +1797,7 @@ export const products: Product[] = [
     description: 'Central/South American coffees with French chicory root. A nod to New Orleans tradition, roasted in-house.',
     weightOz: 12,
     priceInCents: 1800,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://130316444.cdn6.editmysite.com/uploads/1/3/0/3/130316444/6NHGEMHFC7TTAO5LFZMU4FZZ.jpeg',
     buyUrl: 'https://www.heycoffeeco.com/product/hey-coffee-chicory/552',
   },
   {
@@ -1811,7 +1811,7 @@ export const products: Product[] = [
     description: 'HEY\'s rotating single-origin selection — fruit forward, bright, and sweet. Direct trade sourced from ethically managed farms.',
     weightOz: 12,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://130316444.cdn6.editmysite.com/uploads/1/3/0/3/130316444/6NHGEMHFC7TTAO5LFZMU4FZZ.jpeg',
     buyUrl: 'https://www.heycoffeeco.com/s/shop',
   },
 
@@ -1829,7 +1829,7 @@ export const products: Product[] = [
     description: 'From Chelbesa, Yirgacheffe/Gedeb. Hand-selected ripe cherries, dried 15–21 days, turned up to 6x daily. Roaster of the Year quality.',
     weightOz: 10,
     priceInCents: 2300,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://cdn11.bigcommerce.com/s-6kmna89w1k/images/stencil/500x659/products/2331/5524/ETH_-_Kebede_Wako_OCR__05372.1769436798.png?c=1',
     buyUrl: 'https://birdrockcoffee.com/coffee/',
   },
   {
@@ -1843,7 +1843,7 @@ export const products: Product[] = [
     description: 'Bird Rock\'s signature blend — a San Diego staple from one of America\'s most awarded roasters.',
     weightOz: 10,
     priceInCents: 2000,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://cdn11.bigcommerce.com/s-6kmna89w1k/products/1248/images/4644/Bird_Rock_Blend_-_Redux__06853.1715607291.386.513.png?c=1',
     buyUrl: 'https://birdrockcoffee.com/bird-rock-blend/',
   },
   {
@@ -1857,7 +1857,7 @@ export const products: Product[] = [
     description: 'A washed Colombian with classic sweetness and a cola-like finish. Award-winning quality at every step.',
     weightOz: 10,
     priceInCents: 2800,
-    imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop',
+    imageUrl: 'https://cdn11.bigcommerce.com/s-6kmna89w1k/images/stencil/500x659/products/2328/5525/COL_-_El_Porvenir_2026__83084.1769437081.png?c=1',
     buyUrl: 'https://birdrockcoffee.com/coffee/',
   },
 
@@ -1875,7 +1875,7 @@ export const products: Product[] = [
     description: 'From Yirgacheffe, Koke Washing Station. Natural process for explosive fruit character.',
     weightOz: 12,
     priceInCents: 2399,
-    imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop',
+    imageUrl: 'https://static1.squarespace.com/static/55049669e4b030d1c7f84cad/55064f72e4b072c28ec73a38/65945172fbb06476f14ebcde/1764963886574/2025_EthKoke_black_12oz.jpg?format=1500w',
     buyUrl: 'https://www.darkhorsecoffeeroasters.com/shopall/p/ethiopia1',
   },
   {
@@ -1889,7 +1889,7 @@ export const products: Product[] = [
     description: '75% washed, 25% co-fermented Colombian. Complex and balanced — a San Diego original since 2006.',
     weightOz: 12,
     priceInCents: 2299,
-    imageUrl: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop',
+    imageUrl: 'https://static1.squarespace.com/static/55049669e4b030d1c7f84cad/55064f72e4b072c28ec73a38/67f95b3fafef2d57c0877c30/1771557947147/2026BlendBag_LaBestia2oz.png?format=1500w',
     buyUrl: 'https://www.darkhorsecoffeeroasters.com/shopall/p/noprob-3bzcm',
   },
   {
@@ -1903,7 +1903,7 @@ export const products: Product[] = [
     description: 'Three natural-processed coffees all partying together. El Salvador, Ethiopia, and Colombia in a vibrant fruit-forward blend.',
     weightOz: 12,
     priceInCents: 2199,
-    imageUrl: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400&h=400&fit=crop',
+    imageUrl: 'https://static1.squarespace.com/static/55049669e4b030d1c7f84cad/55064f72e4b072c28ec73a38/56743348a12f444ed01663b5/1771556850123/2026BlendBag_FruitParty12oz.png?format=1500w',
     buyUrl: 'https://www.darkhorsecoffeeroasters.com/shopall/p/fruitparty',
   },
 ];

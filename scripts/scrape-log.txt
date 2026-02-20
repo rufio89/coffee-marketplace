@@ -1,0 +1,124 @@
+✓ sey-albino-ibias-tres-cedros: //www.seycoffee.com/cdn/shop/t/34/assets/og-image.jpg?v=120275937164661624301703179605
+✓ sey-bukeye-gaharo-hill: //www.seycoffee.com/cdn/shop/t/34/assets/og-image.jpg?v=120275937164661624301703179605
+✓ sey-wilson-alba-sierra-morena: //www.seycoffee.com/cdn/shop/t/34/assets/og-image.jpg?v=120275937164661624301703179605
+✓ devocion-toro: http://www.devocion.com/cdn/shop/files/TORO-8oz-Devocion-45106166_1024x.png?v=1746657746
+✓ devocion-honey: http://www.devocion.com/cdn/shop/files/Honey-12oz-Devocion-45102948_1024x.png?v=1746657596
+✓ cognoscenti-colombia-gesha: http://static1.squarespace.com/static/58edb6ccb8a79b8da907abe8/5e667a3527360a0a03b16e80/6706f7efad3fa635535b6f74/1767633430774/cover+image+el_diviso+farm+nestor+lasso+holing+cherries.jpg?format=1500w
+✓ cognoscenti-guatemala-santa-elisa: http://images.squarespace-cdn.com/content/v1/58edb6ccb8a79b8da907abe8/52a18665-4f6d-4a1d-8e94-1b7c7107e78b/COGCOFFEEROASTERLOGO1.png?format=1500w
+✓ devocion-wild-forest: http://www.devocion.com/cdn/shop/files/Wild-Forest-12oz-Devocion-45103796_1024x.png?v=1746657634
+✓ cognoscenti-its-a-hoot: http://static1.squarespace.com/static/58edb6ccb8a79b8da907abe8/5e667a3527360a0a03b16e80/622262b620d8dd3455678156/1640122578500/ITSAHOOT2+FINAL.jpg?format=1500w
+✓ alanas-10th-street-blend: http://shop.alanascoffeeroasters.com/cdn/shop/products/DSC_6929.jpg?v=1668642549
+✓ alanas-mar-vista-morning: http://shop.alanascoffeeroasters.com/cdn/shop/collections/Copy_of_DSC_3070.jpg?v=1640852515
+✓ alanas-seasonal-single-origin: http://shop.alanascoffeeroasters.com/cdn/shop/files/Alana_s_Logo_B_W_with-tagline-01_79f08c37-622d-4408-8fa3-3cac740f1138.png?v=1718657162
+✓ unincorporated-sewda-fire: http://unincorporated.coffee/cdn/shop/files/unincorporated-horizontal-lock-up-web-logo-full-colour-rgb_9f7189e5-85ae-4752-84c5-72ed23c0e276.png?v=1632253991&width=2048
+✓ unincorporated-quiet-prophet: http://unincorporated.coffee/cdn/shop/files/QuietProphetBag.png?v=1692304612&width=2048
+✓ unincorporated-three-idiots: http://unincorporated.coffee/cdn/shop/files/ThreeIdiotsBag.png?v=1692304716&width=2048
+✓ sputnik-5lb-bag: http://www.sputnikcoffeecompany.com/cdn/shop/products/5lb_1024x.jpg?v=1606177250
+✓ sputnik-medium-roast-8oz: http://www.sputnikcoffeecompany.com/cdn/shop/products/8oz_1024x.jpg?v=1606177271
+✓ sputnik-ground-vacuum-tin: http://www.sputnikcoffeecompany.com/cdn/shop/files/CanShopify_1024x.png?v=1739195056
+✓ big-shoulders-1848-espresso: http://bigshoulderscoffee.com/cdn/shop/files/BSCWebGraphics_1848ESPRESSO.png?v=1759856645
+✓ big-shoulders-bold-slugger: https://cdn.shopify.com/s/files/1/0605/2469/1549/files/BSCWebGraphics_ETHIOPIASIDAMOGUJI_720x720.png
+✓ big-shoulders-colombia-laboyano: http://bigshoulderscoffee.com/cdn/shop/files/BSCWebTile-ColombiaLaboyano_c9828a85-02a3-4af9-a80b-cd23bfca3d1a.png?v=1769190519
+✓ tweed-foxtrot: http://tweedcoffee.com/cdn/shop/files/Foxtrot_cover.jpg?v=1697131761
+✓ tweed-vixen: http://tweedcoffee.com/cdn/shop/files/Vixen_cover.jpg?v=1697131962
+✓ tweed-sierra-mazateca: https://cdn.shopify.com/s/files/1/0554/6429/6618/files/logo.png?height=628&pad_color=fff&v=1623131623&width=1200
+✗ avoca-solo-chapin: NOT FOUND
+✓ district-whiskey-whisper: http://districtroasters.com/cdn/shop/products/IMG_0971_1200x1200.jpg?v=1638546336
+✓ district-totally-righteous: http://districtroasters.com/cdn/shop/files/2026-02-house-blend_1200x1200.jpg?v=1770328807
+✓ district-ethiopia-single-origin: http://districtroasters.com/cdn/shop/collections/photo-1441757801704-6a71cffed732_1200x1200.jpeg?v=1607642462
+✗ avoca-puro-tico: NOT FOUND
+✗ avoca-mogwai: NOT FOUND
+✓ blackwater-kirinyaga-aa: http://bwcroasters.com/cdn/shop/files/ChatGPT_Image_Jul_31_2025_10_37_29_AM.png?v=1753976264&width=1024
+✓ blackwater-catatumbo: http://bwcroasters.com/cdn/shop/files/Catatumbo_99c84f61-04d6-43d7-84cf-452010c2fe94.png?v=1756321458&width=1024
+✓ blackwater-iyula: http://bwcroasters.com/cdn/shop/files/Iyula.png?v=1756321119&width=1024
+✓ swings-sumatra-blue-tiger: http://www.swingscoffee.com/cdn/shop/files/SumatraBlueTiger_4f6bda34-e0bd-4d7d-a1b7-b184be73c50d.png?v=1762985191
+✓ swings-mesco-blend: http://www.swingscoffee.com/cdn/shop/files/Mesco_Web.png?v=1758730097
+✓ swings-diplomat-blend: http://www.swingscoffee.com/cdn/shop/files/Hero_image_2_56b68c44-0929-4712-a728-60d9f4e282e1.png?v=1769435390
+✓ elixr-weekender-blend: http://elixrcoffee.com/cdn/shop/products/weekenderNEW_1200x1200.png?v=1556206173
+✓ qualia-brazil-fazenda-do-salto: https://d2j6dbq0eux0bg.cloudfront.net/images/117528006/5038657283.jpg
+✓ qualia-ethiopia-uraga-natural: https://d2j6dbq0eux0bg.cloudfront.net/images/117528006/4928064176.webp
+✓ qualia-ethiopia-worka-sakaro: https://d2j6dbq0eux0bg.cloudfront.net/images/117528006/5160224640.jpg
+✓ elixr-treehouse-blend: http://elixrcoffee.com/cdn/shop/products/treehouseNEW_1200x1200.png?v=1556205902
+✓ elixr-lunar-lander: http://elixrcoffee.com/cdn/shop/products/lunarNEW_1200x1200.png?v=1556205846
+✓ persimmon-friday-coffee-club: http://persimmoncoffee.com/cdn/shop/files/january-2025-02_98ea7022-f538-4b79-a011-db38f10f8d9e.png?v=1734952167
+✓ persimmon-colombia-gaeul: http://persimmoncoffee.com/cdn/shop/files/PRODUCT_1.jpg?v=1734459521
+✓ brash-miguel-menendez: http://brashcoffee.com/cdn/shop/files/brash_product-Miguel_Menedez_Las_delicias_2.png?v=1770506122
+✓ brash-dos-ninas-san-isidro: http://brashcoffee.com/cdn/shop/files/brash_product-Dos_Ninas.png?v=1770506247
+✓ brash-ethiopia-bensa: https://cdn.shopify.com/s/files/1/0023/8072/6330/files/Brashcoffee_Home_page.png?v=1720555732
+✓ acr-brazil-cerrado-santana: https://d2j6dbq0eux0bg.cloudfront.net/images/23634582/1340653498.jpg
+✓ acr-shreider-og: https://d2j6dbq0eux0bg.cloudfront.net/images/23634582/1340666614.jpg
+✓ acr-bills-special: https://d2j6dbq0eux0bg.cloudfront.net/images/23634582/1340669937.jpg
+✓ panther-west-coast-espresso: http://panthercoffee.com/cdn/shop/files/west_coast_12oz_bag.jpg?v=1749565911
+✓ panther-east-coast-espresso: http://panthercoffee.com/cdn/shop/files/east_coast_12oz_bag_ac730e08-c6d3-454b-92a4-cf70a6146f1d.jpg?v=1749566261
+✓ panther-1927-blend: http://panthercoffee.com/cdn/shop/files/1927_12oz_bag_angled_faf78ec0-12c0-4f41-9bce-8eb85d6bf6b0.jpg?v=1749571539
+✓ great-circle-gc-heart: http://www.greatcirclecoffee.com/cdn/shop/files/2B5215DE-3A7B-46E7-8507-6D11699D287E.jpg?v=1743427362
+✓ great-circle-primavera: http://www.greatcirclecoffee.com/cdn/shop/files/0EC1561E-511B-4A26-A17A-504D2ED405BF.jpg?v=1742956090
+✓ great-circle-deep-house: http://www.greatcirclecoffee.com/cdn/shop/files/B8801070-DAC1-4703-BB31-4CE3634BB338.jpg?v=1742955144
+✓ press-twitch-espresso: http://presscoffee.com/cdn/shop/files/twitch-espresso_bd914e75-b8ae-40cd-b450-2be8a89c54a1_1200x1200.png?v=1691181943
+✓ press-guatemala-ayarza: http://presscoffee.com/cdn/shop/products/GuatemalaAyarzaWineSeries_1200x1200.png?v=1658179855
+✓ press-evergreen-organic: http://presscoffee.com/cdn/shop/files/evergreen-organic-bag-2_1200x1200.png?v=1748627880
+✓ cartel-blend-forty-eight: https://cartelroasting.co/wp-content/uploads/2022/12/B48-GCA-award-mockup-SIDE.png
+✓ blanchards-hateso: http://blanchardscoffee.com/cdn/shop/files/blanchards_broadstreet_front_a985903d-8fd7-43f5-9e12-6ed88244a5bf.jpg?v=1595680436
+✓ blanchards-blend: http://blanchardscoffee.com/cdn/shop/files/Blanchards_12oz_Product_Blanchards.png?v=1705356701
+✓ blanchards-handshake: http://blanchardscoffee.com/cdn/shop/files/Blanchards_12oz_Product_Handshake.png?v=1705356778
+✗ cartel-carmen-washed: NOT FOUND
+✗ cartel-seasonal-single-origin: NOT FOUND
+✗ slate-under-pressure: NOT FOUND
+✗ slate-cream-and-sugar: NOT FOUND
+✗ elm-cocoa-cherry: NOT FOUND
+✓ elm-9-swans: https://cdn.shopify.com/s/files/1/0011/6867/0773/files/Seamless_9_Swans_web_e46c0aa4-9510-465a-a5c9-e8b0d30c0acb.jpg?v=1728061759
+✗ elm-colombia-hugo-melo: NOT FOUND
+✗ slate-unfiltered: NOT FOUND
+✓ heart-phono: http://www.heartroasters.com/cdn/shop/files/Phono_LosAndes_2026_OnlineImage_1.png?v=1769453063
+✓ heart-stereo-blend: http://www.heartroasters.com/cdn/shop/files/Stereo_Nyeri_LosAndes_2026_OnlineImage.png?v=1769445429
+✓ heart-colombia-javier-omar: http://www.heartroasters.com/cdn/shop/files/Colombia_JavierOmarColombia_Fellow_2026_OnlineImage_3.png?v=1770998975
+✓ coava-so-blend: http://shop.coavacoffee.com/cdn/shop/files/SO_Blend_1Kilo_Spro_2025_grande.png?v=1743971651
+✓ coava-sumatra-ribang-gayo: https://cdn.shopify.com/s/files/1/0057/2942/collections/2020-home_shop_coffee.png?v=1730910172
+✓ coava-el-chicuate: http://shop.coavacoffee.com/cdn/shop/files/ElChicuate_Bulk_spro_1Kilo_2025_0fe1a37f-229e-4bac-9218-e9dd88629867_grande.png?v=1767720936
+✓ sightglass-kenya-gatina: http://sightglasscoffee.com/cdn/shop/files/12oz-Ecomm_Pack-Kenya-Gatina_AA-min.png?v=1759795560
+✓ sightglass-owls-howl: http://sightglasscoffee.com/cdn/shop/files/Bag-12oz-ESPRESSO-Organic-Owls_Howl.png?v=1768455335
+✓ sightglass-blueboon: http://sightglasscoffee.com/cdn/shop/files/Bag-12oz-BLENDS-Organic-Blueboon.png?v=1763954710
+✓ ritual-hunapu-guatemala: https://ritualcoffee.com/wp-content/uploads/2023/08/hunapu-20th-1280x1280.png
+✓ ritual-el-alto-costa-rica: https://ritualcoffee.com/wp-content/uploads/2023/10/el-alto25-1-1280x1280.png
+✓ sweet-bloom-hometown: http://sweetbloomcoffee.com/cdn/shop/files/130598_8eff7b8a844d65b830c0d03f288db5bf.webp?v=1771350633
+✗ sweet-bloom-los-naranjos: NOT FOUND
+✓ ritual-el-cipres-costa-rica: https://ritualcoffee.com/wp-content/uploads/2021/04/el-cipres-1-1280x1280.png
+✗ sweet-bloom-hambela: NOT FOUND
+✓ merit-lucem: http://meritcoffee.com/cdn/shop/files/Lucem-Colombia-MeritCoffee.webp?v=1762750128
+✓ huckleberry-rwanda-rambagirakawa: https://cdn.shopify.com/s/files/1/0299/9077/files/2025_Rwanda_Rambagkirakawa_Natural.webp
+✗ huckleberry-honduras-sergio: NOT FOUND
+✗ huckleberry-phantom-limb: NOT FOUND
+✓ fleet-guest-roaster-selection: http://static1.squarespace.com/static/5539af40e4b0033a4f54912c/t/59a7451137c5810de9019e42/1504134419507/fleet+logo+-05.png?format=1500w
+✓ merit-andino-leal: http://meritcoffee.com/cdn/shop/files/AndinoLeal-Colombia-MeritCoffee.webp?v=1762749990
+✓ fleet-seasonal-pour-over: http://static1.squarespace.com/static/5539af40e4b0033a4f54912c/t/59a7451137c5810de9019e42/1504134419507/fleet+logo+-05.png?format=1500w
+✓ merit-roasters-choice: http://meritcoffee.com/cdn/shop/collections/coffee_1b360c0a-fed4-4bfb-941f-eff2edf7f32a.jpg?v=1762751018
+✓ frothy-monkey-12south: http://frothymonkeycoffee.com/cdn/shop/files/12South-12oz-WB_CM.2025.224.png?v=1742482651
+✓ frothy-monkey-brute: http://frothymonkeycoffee.com/cdn/shop/files/Brute-12oz-WB_CM.2025.224_b84a69d3-54a7-4a04-9282-6904fee6920a.png?v=1747245906
+✓ crema-tres-banderas: http://crema-coffee.com/cdn/shop/files/Coffee_TresBanderas_2024_1200x1200.jpg?v=1728915491
+✓ crema-single-origin: http://crema-coffee.com/cdn/shop/files/Coffee_SingleOrigin_2024_white_1200x1200.jpg?v=1730845587
+✓ crema-blue-heron: http://crema-coffee.com/cdn/shop/files/crema-logo-black_1200x1200.png?v=1689260650
+✓ frothy-monkey-howler: http://frothymonkeycoffee.com/cdn/shop/files/Howler-12oz-WB_CM.2025.224.png?v=1742482651
+✓ george-howell-alchemy-espresso: https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_Alchemy.png?v=1762963664
+✓ george-howell-worka-chelbessa: https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_BagWorkaChelbessa25.png?v=1762964080
+✓ george-howell-tarrazu-french: https://cdn.shopify.com/s/files/1/0550/4119/6267/files/GHC_DotaLight.png?v=1762963926
+✓ gracenote-alpha-espresso: http://gracenotecoffee.com/cdn/shop/files/ALPHA-retailbag_1d017e90-f4d1-40f6-a825-cdc364188b85.jpg?v=1740171185
+✓ gracenote-guatemala-finca-la-providencia: http://gracenotecoffee.com/cdn/shop/files/GracenoteLogo.png?height=628&pad_color=ffffff&v=1738855329&width=1200
+✓ gracenote-ethiopia-misty-valley: http://gracenotecoffee.com/cdn/shop/files/Misty2021.jpg?v=1738698985
+✓ dogwood-futurist-organic: https://cdn.shopify.com/s/files/1/0063/4412/files/LogoImage.png?v=1730325178
+✓ dogwood-neon-espresso: http://www.dogwoodcoffee.com/cdn/shop/products/Neon_grande.png?v=1620847812
+✓ dogwood-futurist-colombia: http://www.dogwoodcoffee.com/cdn/shop/files/Futurist-Aji_144fe92e-6ee1-4ac0-839a-da52ebfb3c59_grande.png?v=1768344335
+✓ spyhouse-star-of-the-north: http://spyhousecoffee.com/cdn/shop/products/SCR_10ozBag_StaroftheNorth.png?v=1742223909
+✓ spyhouse-orion: http://spyhousecoffee.com/cdn/shop/products/SCR_10ozBag_Orion.png?v=1742223919
+✓ spyhouse-ethiopia-jigesa: https://cdn.shopify.com/s/files/1/0266/4909/t/39/assets/button-arrow.png
+✓ french-truck-nola-dark-roast: http://www.frenchtruckcoffee.com/cdn/shop/files/FrenchTruckcoffee_PremiumneworleansDarkRoast_2.png?v=1740673266&width=1024
+✓ french-truck-le-grand-coq-rouge: http://www.frenchtruckcoffee.com/cdn/shop/files/FrenchTruckCoffeeLegrandCOQRouge2_c2b74bc3-5e9b-48e0-aea0-2102edeed269.png?v=1740673265&width=1024
+✗ french-truck-rougarou: NOT FOUND
+✗ hey-cafe-pink-label: NOT FOUND
+✓ hey-cafe-coffee-chicory: https://130316444.cdn6.editmysite.com/uploads/1/3/0/3/130316444/6NHGEMHFC7TTAO5LFZMU4FZZ.jpeg
+✗ hey-cafe-hello-espresso: NOT FOUND
+✓ bird-rock-blend: https://cdn11.bigcommerce.com/s-6kmna89w1k/products/1248/images/4644/Bird_Rock_Blend_-_Redux__06853.1715607291.386.513.png?c=1
+✗ bird-rock-ethiopia-kebede-wako: NOT FOUND
+✓ dark-horse-ethiopia-yirgacheffe: http://static1.squarespace.com/static/55049669e4b030d1c7f84cad/55064f72e4b072c28ec73a38/65945172fbb06476f14ebcde/1764963886574/2025_EthKoke_black_12oz.jpg?format=1500w
+✗ bird-rock-colombia-el-porvenir: NOT FOUND
+✓ dark-horse-la-bestia: http://static1.squarespace.com/static/55049669e4b030d1c7f84cad/55064f72e4b072c28ec73a38/67f95b3fafef2d57c0877c30/1771557947147/2026BlendBag_LaBestia2oz.png?format=1500w
+✓ dark-horse-fruit-party: http://static1.squarespace.com/static/55049669e4b030d1c7f84cad/55064f72e4b072c28ec73a38/56743348a12f444ed01663b5/1771556850123/2026BlendBag_FruitParty12oz.png?format=1500w
