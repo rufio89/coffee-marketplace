@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  /* Coffee color palette */
+  --color-coffee-50: #fdf8f0;
+  --color-coffee-100: #f5ead6;
+  --color-coffee-200: #e8d5b0;
+  --color-coffee-300: #d4b882;
+  --color-coffee-400: #c49a5c;
+  --color-coffee-500: #a67c42;
+  --color-coffee-600: #8b6534;
+  --color-coffee-700: #6f4f2a;
+  --color-coffee-800: #5a3f22;
+  --color-coffee-900: #3d2b17;
+  --color-coffee-950: #261a0e;
+
+  /* Cream/warm neutrals */
+  --color-cream-50: #fefdfb;
+  --color-cream-100: #fdf9f0;
+  --color-cream-200: #f9f1e1;
+  --color-cream-300: #f0e2c8;
+  --color-cream-400: #e5cfaa;
+
+  /* Accent — warm amber for CTAs */
+  --color-amber-500: #d97706;
+  --color-amber-600: #b45309;
+  --color-amber-700: #92400e;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  @apply bg-cream-50 text-coffee-900 antialiased;
+  margin: 0;
+}
