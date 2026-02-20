@@ -58,7 +58,7 @@ export function searchProducts(query: string): Product[] {
 export function getTrendingProducts(): Product[] {
   // Return a curated selection of products from different roasters
   const trendingIds = [
-    'blanchards-hateso',
+    'blanchards-beartrap-espresso',
     'sey-bukeye-gaharo-hill',
     'cognoscenti-colombia-gesha',
     'panther-west-coast-espresso',

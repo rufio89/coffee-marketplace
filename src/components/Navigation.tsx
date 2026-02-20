@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Coffee, Menu, X, Search } from 'lucide-react';
+import { SearchBar } from './SearchBar';
 import { cities } from '../data';
 
 export function Navigation() {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [searchOpen, setSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const navigate = useNavigate();
 
@@ -14,7 +14,6 @@ export function Navigation() {
     if (searchQuery.trim()) {
       navigate(`/products?search=${encodeURIComponent(searchQuery.trim())}`);
       setSearchQuery('');
-      setSearchOpen(false);
       setMobileOpen(false);
     }
   }
@@ -65,13 +64,14 @@ export function Navigation() {
             >
               All Coffees
             </Link>
-            <button
-              onClick={() => setSearchOpen(!searchOpen)}
-              className="rounded-lg p-2 text-coffee-500 transition-colors hover:bg-coffee-50 hover:text-coffee-700"
-              aria-label="Search"
-            >
-              <Search className="h-4 w-4" />
-            </button>
+            <form onSubmit={handleSearch} className="w-48 lg:w-64">
+              <SearchBar
+                size="sm"
+                value={searchQuery}
+                onChange={setSearchQuery}
+                placeholder="Search coffees..."
+              />
+            </form>
           </nav>
 
           {/* Mobile menu button */}
@@ -84,24 +84,6 @@ export function Navigation() {
           </button>
         </div>
 
-        {/* Desktop search bar */}
-        {searchOpen && (
-          <div className="hidden border-t border-coffee-100 py-3 md:block">
-            <form onSubmit={handleSearch} className="mx-auto max-w-md">
-              <div className="relative">
-                <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-coffee-400" />
-                <input
-                  type="text"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Search coffees, roasters, origins..."
-                  className="w-full rounded-lg border border-coffee-200 bg-white py-2 pl-9 pr-4 text-sm text-coffee-900 placeholder-coffee-400 focus:border-coffee-500 focus:outline-none focus:ring-2 focus:ring-coffee-500/20"
-                  autoFocus
-                />
-              </div>
-            </form>
-          </div>
-        )}
       </div>
 
       {/* Mobile menu */}
