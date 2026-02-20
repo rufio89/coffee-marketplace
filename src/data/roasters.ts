@@ -39,7 +39,7 @@ export const roasters: Roaster[] = [
     specialties: ['Single Origin', 'Direct Trade', 'Espresso'],
     tags: ['minority-owned', 'single-origin', 'direct-trade'],
     imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&h=400&fit=crop',
-    websiteUrl: 'https://www.cognoscenticoffee.com',
+    websiteUrl: 'https://cogcoffee.com',
     featured: false,
   },
   {
@@ -93,7 +93,7 @@ export const roasters: Roaster[] = [
     specialties: ['Seasonal Roasts', 'Single Origin', 'Espresso'],
     tags: ['seasonal', 'craft', 'curated'],
     imageUrl: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&h=400&fit=crop',
-    websiteUrl: 'https://www.tweedcoffeeroasters.com',
+    websiteUrl: 'https://tweedcoffee.com',
     featured: false,
   },
   {
@@ -133,7 +133,7 @@ export const roasters: Roaster[] = [
     specialties: ['Seasonal Sourcing', 'Medium Roast', 'Subscriptions'],
     tags: ['seasonal', 'natural-sweetness', 'rotating-menu'],
     imageUrl: 'https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=600&h=400&fit=crop',
-    websiteUrl: 'https://www.blackwatercoffeeroasters.com',
+    websiteUrl: 'https://bwcroasters.com',
     featured: false,
   },
   // Washington DC
@@ -377,7 +377,7 @@ export const roasters: Roaster[] = [
     specialties: ['Third Wave Pioneer', 'Direct Trade', 'Light Roast'],
     tags: ['pioneer', 'direct-trade', 'mission-district'],
     imageUrl: 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&h=400&fit=crop',
-    websiteUrl: 'https://www.ritualroasters.com',
+    websiteUrl: 'https://ritualcoffee.com',
     featured: false,
   },
   // Denver
@@ -458,7 +458,7 @@ export const roasters: Roaster[] = [
     specialties: ['Direct Trade', 'Single Origin', 'Espresso'],
     tags: ['nashville-pioneer', 'direct-trade', 'southern-favorite'],
     imageUrl: 'https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=600&h=400&fit=crop',
-    websiteUrl: 'https://www.crfrothymonkey.com',
+    websiteUrl: 'https://crema-coffee.com',
     featured: false,
   },
   // Boston
@@ -539,7 +539,7 @@ export const roasters: Roaster[] = [
     specialties: ['In-House Roasting', 'Direct Trade', 'Community Hub'],
     tags: ['community-driven', 'in-house', 'southern-warmth'],
     imageUrl: 'https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&h=400&fit=crop',
-    websiteUrl: 'https://www.heycafe504.com',
+    websiteUrl: 'https://www.heycoffeeco.com',
     featured: false,
   },
   // San Diego

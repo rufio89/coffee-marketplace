@@ -58,18 +58,18 @@ export function searchProducts(query: string): Product[] {
 export function getTrendingProducts(): Product[] {
   // Return a curated selection of products from different roasters
   const trendingIds = [
-    'blanchards-ethiopia-banko',
-    'sey-ethiopia-worka',
-    'district-gesha-village',
-    'panther-old-school-espresso',
-    'elixr-ethiopia-yirgacheffe',
-    'cognoscenti-kenya-kirinyaga',
-    'big-shoulders-smart-ass',
-    'tweed-colombia-pink-bourbon',
-    'sweet-bloom-ethiopia-raro',
-    'bird-rock-ethiopia-ardi',
-    'heart-ethiopia-banko-gotiti',
-    'george-howell-ethiopia-mamuto',
+    'blanchards-hateso',
+    'sey-bukeye-gaharo-hill',
+    'cognoscenti-colombia-gesha',
+    'panther-west-coast-espresso',
+    'elixr-lunar-lander',
+    'sightglass-kenya-gatina',
+    'big-shoulders-1848-espresso',
+    'tweed-sierra-mazateca',
+    'sweet-bloom-hambela',
+    'bird-rock-ethiopia-kebede-wako',
+    'heart-stereo-blend',
+    'george-howell-worka-chelbessa',
   ];
   return trendingIds
     .map((id) => products.find((p) => p.id === id))
